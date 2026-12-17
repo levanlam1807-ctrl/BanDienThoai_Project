@@ -17,7 +17,7 @@ Thiết kế và xây dựng Website bán điện thoại.
 ## Hướng dẫn cài đặt và chạy ứng dụng
 
 - Bước 1: Clone kho lưu trữ
-  git clone <url>
+  git clone <https://github.com/levanlam1807-ctrl/BanDienThoai_Project.git>
 
 - Bước 2: Cài đặt phụ thuộc
   npm install
